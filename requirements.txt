@@ -1,0 +1,12 @@
+# Core
+ultralytics>=8.3.0        # YOLOv8 / YOLO11 training & inference
+opencv-python>=4.9.0      # baca/tulis video untuk inferensi
+
+# Dataset download
+roboflow>=1.1.0           # download dataset dari Roboflow Universe
+
+# Utilitas
+PyYAML>=6.0
+matplotlib>=3.7.0
+tqdm>=4.66.0
+requests>=2.31.0

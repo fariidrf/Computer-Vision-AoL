@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# YOLO / training artifacts
+runs/
+datasets/
+*.pt
+!yolov8n.pt.placeholder
+
+# Video & media hasil
+*.mp4
+*.avi
+*.mov
+result_h264.mp4
+output_annotated.mp4
+
+# OS / editor
+.DS_Store
+.ipynb_checkpoints/

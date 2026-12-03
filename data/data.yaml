@@ -1,0 +1,31 @@
+# Konfigurasi dataset YOLO untuk deteksi PPE (2 class)
+#
+# Setelah menjalankan src/download_dataset.py, struktur folder dataset
+# biasanya seperti ini:
+#
+#   datasets/ppe/
+#   ├── train/
+#   │   ├── images/
+#   │   └── labels/
+#   ├── valid/
+#   │   ├── images/
+#   │   └── labels/
+#   └── test/
+#       ├── images/
+#       └── labels/
+#
+# Sesuaikan 'path' di bawah dengan lokasi dataset hasil download.
+# Di Colab biasanya: /content/PPE-Detection/datasets/ppe
+
+path: ../datasets/ppe      # root dataset (relatif terhadap file ini, atau absolut)
+train: train/images        # folder gambar training
+val: valid/images          # folder gambar validasi
+test: test/images          # folder gambar test (opsional)
+
+# PENTING: urutan & index HARUS konsisten dengan label (.txt) di dataset.
+# Target proyek: tepat 2 class.
+names:
+  0: helmet
+  1: vest
+
+nc: 2                      # jumlah class
